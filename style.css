@@ -1,0 +1,166 @@
+/* Main container */
+.main {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+/* Sidebar */
+.css-1d391kg {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Buttons */
+.stButton>button {
+    border-radius: 20px;
+    border: none;
+    padding: 10px 24px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    background: linear-gradient(45deg, #3498db, #2ecc71);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* File uploader */
+.stFileUploader>div>div {
+    border: 2px dashed #3498db;
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.stFileUploader>div>div:hover {
+    border-color: #2ecc71;
+    background-color: rgba(46, 204, 113, 0.05);
+}
+
+/* Progress bars */
+.stProgress>div>div>div {
+    background: linear-gradient(90deg, #3498db, #2ecc71);
+    border-radius: 10px;
+    height: 10px;
+}
+
+/* Cards */
+.css-1r6slb0 {
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.css-1r6slb0:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* Tabs */
+.stTabs>div>div>div>div {
+    color: #7f8c8d;
+    font-weight: 600;
+}
+
+.stTabs>div>div>div[data-baseweb="tab"][aria-selected="true"] {
+    color: #3498db;
+    border-bottom: 3px solid #3498db;
+}
+
+/* Sliders */
+.stSlider>div>div>div>div {
+    background: #3498db;
+}
+
+/* Expanders */
+.stExpander {
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2980b9;
+}
+
+/* Tooltips */
+[data-tooltip] {
+    position: relative;
+    cursor: pointer;
+}
+
+[data-tooltip]:before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 12px;
+    background: #2c3e50;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+[data-tooltip]:hover:before {
+    opacity: 1;
+    visibility: visible;
+    bottom: calc(100% + 5px);
+}
+
+/* Loading spinner */
+.stSpinner>div>div {
+    border-color: #3498db transparent transparent transparent !important;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .stButton>button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .stFileUploader>div>div {
+        padding: 1rem;
+    }
+}
