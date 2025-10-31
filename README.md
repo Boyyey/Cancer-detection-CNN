@@ -26,8 +26,8 @@ DermaScan AI is an advanced deep learning application for early detection of ski
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/boyyey/skin-cancer-detection.git
-   cd skin-cancer-detection
+   git clone https://github.com/boyyey/cancer-detection-CNN.git
+   cd cancer-detection-CNN
    ```
 
 2. **Create and activate virtual environment**
